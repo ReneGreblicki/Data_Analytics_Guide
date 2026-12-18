@@ -7,7 +7,7 @@
 A concise, end-to-end PostgreSQL guide for answering data analytics questions. It starts with tables and filters, then builds through aggregation, joins, dates, window functions, data changes, performance, and one complete analytical query.
 
 - [Download the complete SQL lesson notebook](https://github.com/ReneGreblicki/SQL_guide/blob/main/download_notebook/SQL_Lesson_Notebook.docx)
-- [Download the 18-page visual cheatsheet](https://github.com/ReneGreblicki/SQL_guide/tree/main/notes/download_notes)
+- [Download the 18-page visual cheatsheet](https://github.com/ReneGreblicki/Data_Analytics_Guide/tree/main/SQL_Guide/download_notes)
 
 ## How to use this guide
 
