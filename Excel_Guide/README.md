@@ -985,7 +985,7 @@ Grand totals evaluate the measure under total filter context. They are not alway
 
 ![Excel Cheatsheet 09](notes/Excel_Cheatsheet_09.png)
 
-![Excel Cheatsheet 10](notes/Excel_Cheatsheet_10.png)
+![Excel Cheatsheet 10](Data_Analytics_Guide/Excel_Guide/notes/Excel_Cheatsheet_10.png)
 
 ![Excel Cheatsheet 11](notes/Excel_Cheatsheet_11.png)
 
