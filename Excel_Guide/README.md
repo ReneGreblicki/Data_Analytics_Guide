@@ -2,7 +2,7 @@
 
 A concise guide to spreadsheet analysis, Power Query, Power Pivot, M and DAX.
 
-[Download the complete lesson notebook](https://github.com/ReneGreblicki/excel_guide/tree/main/notebook) 
+[Download the complete lesson notebook](https://github.com/ReneGreblicki/Data_Analytics_Guide/tree/main/Excel_Guide/download_notebook) 
 
 [Download the 18-page visual cheatsheet](https://github.com/ReneGreblicki/excel_guide/tree/main/notes)
 
