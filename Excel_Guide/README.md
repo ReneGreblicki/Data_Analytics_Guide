@@ -1002,5 +1002,3 @@ Grand totals evaluate the measure under total filter context. They are not alway
 ![Excel Cheatsheet 17](download_notes/Excel_Cheatsheet_17.png)
 
 ![Excel Cheatsheet 18](download_notes/Excel_Cheatsheet_18.png)
-
-![Excel Cheatsheet 18](notes/Excel_Cheatsheet_18.png)
